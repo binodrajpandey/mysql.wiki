@@ -40,3 +40,8 @@ mysql> Flush privilages;
 mysql> drop user 'random'@'localhost';
 Query OK, 0 rows affected (0.01 sec)
 ```
+6. Exit
+```
+mysql> quit;
+Bye
+```
